@@ -1,0 +1,7 @@
+{
+  "name": "Gujar Khan Directory",
+  "description": "A premium business directory for Gujar Khan, Punjab, Pakistan, featuring verified and featured listings with a lead generation system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
